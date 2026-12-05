@@ -1,4 +1,10 @@
 {
-  "enabled": false,
-  "applicationId": "com.barberly.barberly_customer"
+  "enabled": true,
+  "applicationId": "com.barberly.barberly_customer",
+  "version": "2.0.0",
+  "buildNumber": 9,
+  "minimumSupportedBuildNumber": 0,
+  "downloadUrl": "https://github.com/barberly-dev/BARBERLY-Updates/releases/download/V2.0.0/barberly-customer.apk",
+  "sha256": "9d00ce8d9e93c34cc7ac6084e9aef6ce429726a8938cbbd637a057056630a806",
+  "releaseNotes": "BARBERLY للزبون 2.0.0 (build 9). تحسينات الواجهة وإصلاحات."
 }
