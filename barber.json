@@ -1,10 +1,10 @@
 {
   "enabled": true,
   "applicationId": "com.barberly.barberly_barber",
-  "version": "2.0.1",
-  "buildNumber": 10,
+  "version": "3.0.0",
+  "buildNumber": 13,
   "minimumSupportedBuildNumber": 0,
-  "downloadUrl": "https://github.com/barberly-dev/BARBERLY-Updates/releases/download/V2.0.1/barberly-barber.apk",
-  "sha256": "d012b619b874b9a0d3a0b9dfbba2d575d2e6aa5de91256b09ed6a171e4dec643",
-  "releaseNotes": "BARBERLY للحلاق 2.0.1 (build 10). تحسينات الواجهة وإصلاحات."
+  "downloadUrl": "https://github.com/barberly-dev/BARBERLY-Updates/releases/download/V3.0.0/barberly-barber.apk",
+  "sha256": "b921ee614090264e0f6f720b415bcf7eaa885f5dc631413009fee9f122cfd890",
+  "releaseNotes": "BARBERLY للحلاق 3.0.0 (build 13). تحسينات الواجهة وإصلاحات."
 }
