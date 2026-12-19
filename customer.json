@@ -1,10 +1,10 @@
 {
   "enabled": true,
   "applicationId": "com.barberly.barberly_customer",
-  "version": "3.1.0",
-  "buildNumber": 14,
+  "version": "3.2.0",
+  "buildNumber": 15,
   "minimumSupportedBuildNumber": 0,
-  "downloadUrl": "https://github.com/barberly-dev/BARBERLY-Updates/releases/download/V3.1.0/barberly-customer.apk",
-  "sha256": "bcb1b2b62c8a29f58ef8f7c51406f4c762da24e17339e99360d44ded094e7410",
-  "releaseNotes": "BARBERLY للزبون 3.1.0 (build 14). تحسينات الواجهة وإصلاحات."
+  "downloadUrl": "https://github.com/barberly-dev/BARBERLY-Updates/releases/download/V3.2.0/barberly-customer.apk",
+  "sha256": "e7080217650c7192b70708d9586704ee402be31694a33b1a3bc4669c8be0a79a",
+  "releaseNotes": "BARBERLY للزبون 3.2.0 (build 15). تحسينات الواجهة وإصلاحات."
 }
